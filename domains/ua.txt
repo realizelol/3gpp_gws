@@ -11,4 +11,8 @@ epdg.epc.mnc010.mcc255.pub.3gppnetwork.org
 epdg.epc.mnc021.mcc255.pub.3gppnetwork.org
 epdg.epc.mnc023.mcc255.pub.3gppnetwork.org
 epdg.epc.mnc025.mcc255.pub.3gppnetwork.org
+epdg.epc.mnc039.mcc255.pub.3gppnetwork.org
+epdg.epc.mnc050.mcc255.pub.3gppnetwork.org
+epdg.epc.mnc067.mcc255.pub.3gppnetwork.org
+epdg.epc.mnc068.mcc255.pub.3gppnetwork.org
 epdg.epc.mnc099.mcc255.pub.3gppnetwork.org

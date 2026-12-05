@@ -8,4 +8,5 @@ epdg.epc.mnc007.mcc231.pub.3gppnetwork.org
 epdg.epc.mnc008.mcc231.pub.3gppnetwork.org
 epdg.epc.mnc009.mcc231.pub.3gppnetwork.org
 epdg.epc.mnc010.mcc231.pub.3gppnetwork.org
+epdg.epc.mnc015.mcc231.pub.3gppnetwork.org
 epdg.epc.mnc099.mcc231.pub.3gppnetwork.org

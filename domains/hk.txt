@@ -25,6 +25,7 @@ epdg.epc.mnc023.mcc454.pub.3gppnetwork.org
 epdg.epc.mnc024.mcc454.pub.3gppnetwork.org
 epdg.epc.mnc025.mcc454.pub.3gppnetwork.org
 epdg.epc.mnc026.mcc454.pub.3gppnetwork.org
+epdg.epc.mnc028.mcc454.pub.3gppnetwork.org
 epdg.epc.mnc029.mcc454.pub.3gppnetwork.org
 epdg.epc.mnc030.mcc454.pub.3gppnetwork.org
 epdg.epc.mnc031.mcc454.pub.3gppnetwork.org

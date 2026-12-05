@@ -1,3 +1,5 @@
+epdg.epc.mnc000.mcc428.pub.3gppnetwork.org
+epdg.epc.mnc001.mcc428.pub.3gppnetwork.org
 epdg.epc.mnc088.mcc428.pub.3gppnetwork.org
 epdg.epc.mnc091.mcc428.pub.3gppnetwork.org
 epdg.epc.mnc098.mcc428.pub.3gppnetwork.org

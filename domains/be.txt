@@ -1,12 +1,14 @@
 epdg.epc.mnc000.mcc206.pub.3gppnetwork.org
 epdg.epc.mnc001.mcc206.pub.3gppnetwork.org
 epdg.epc.mnc002.mcc206.pub.3gppnetwork.org
+epdg.epc.mnc004.mcc206.pub.3gppnetwork.org
 epdg.epc.mnc005.mcc206.pub.3gppnetwork.org
 epdg.epc.mnc006.mcc206.pub.3gppnetwork.org
 epdg.epc.mnc007.mcc206.pub.3gppnetwork.org
 epdg.epc.mnc008.mcc206.pub.3gppnetwork.org
 epdg.epc.mnc009.mcc206.pub.3gppnetwork.org
 epdg.epc.mnc010.mcc206.pub.3gppnetwork.org
+epdg.epc.mnc012.mcc206.pub.3gppnetwork.org
 epdg.epc.mnc015.mcc206.pub.3gppnetwork.org
 epdg.epc.mnc016.mcc206.pub.3gppnetwork.org
 epdg.epc.mnc020.mcc206.pub.3gppnetwork.org

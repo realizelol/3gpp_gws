@@ -22,5 +22,6 @@ epdg.epc.mnc021.mcc232.pub.3gppnetwork.org
 epdg.epc.mnc022.mcc232.pub.3gppnetwork.org
 epdg.epc.mnc023.mcc232.pub.3gppnetwork.org
 epdg.epc.mnc024.mcc232.pub.3gppnetwork.org
+epdg.epc.mnc076.mcc901.pub.3gppnetwork.org
 epdg.epc.mnc091.mcc232.pub.3gppnetwork.org
 epdg.epc.mnc092.mcc232.pub.3gppnetwork.org

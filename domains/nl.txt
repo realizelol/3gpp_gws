@@ -36,3 +36,4 @@ epdg.epc.mnc066.mcc204.pub.3gppnetwork.org
 epdg.epc.mnc067.mcc204.pub.3gppnetwork.org
 epdg.epc.mnc068.mcc204.pub.3gppnetwork.org
 epdg.epc.mnc069.mcc204.pub.3gppnetwork.org
+epdg.epc.mnc098.mcc204.pub.3gppnetwork.org

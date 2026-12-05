@@ -38,8 +38,10 @@ epdg.epc.mnc620.mcc302.pub.3gppnetwork.org
 epdg.epc.mnc630.mcc302.pub.3gppnetwork.org
 epdg.epc.mnc640.mcc302.pub.3gppnetwork.org
 epdg.epc.mnc650.mcc302.pub.3gppnetwork.org
+epdg.epc.mnc651.mcc302.pub.3gppnetwork.org
 epdg.epc.mnc652.mcc302.pub.3gppnetwork.org
 epdg.epc.mnc653.mcc302.pub.3gppnetwork.org
+epdg.epc.mnc654.mcc302.pub.3gppnetwork.org
 epdg.epc.mnc655.mcc302.pub.3gppnetwork.org
 epdg.epc.mnc656.mcc302.pub.3gppnetwork.org
 epdg.epc.mnc657.mcc302.pub.3gppnetwork.org

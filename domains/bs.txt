@@ -1,2 +1,4 @@
+epdg.epc.mnc003.mcc364.pub.3gppnetwork.org
+epdg.epc.mnc030.mcc364.pub.3gppnetwork.org
 epdg.epc.mnc039.mcc364.pub.3gppnetwork.org
 epdg.epc.mnc049.mcc364.pub.3gppnetwork.org

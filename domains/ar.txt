@@ -1,3 +1,4 @@
+epdg.epc.mnc007.mcc722.pub.3gppnetwork.org
 epdg.epc.mnc010.mcc722.pub.3gppnetwork.org
 epdg.epc.mnc020.mcc722.pub.3gppnetwork.org
 epdg.epc.mnc034.mcc722.pub.3gppnetwork.org
@@ -6,5 +7,6 @@ epdg.epc.mnc070.mcc722.pub.3gppnetwork.org
 epdg.epc.mnc310.mcc722.pub.3gppnetwork.org
 epdg.epc.mnc320.mcc722.pub.3gppnetwork.org
 epdg.epc.mnc330.mcc722.pub.3gppnetwork.org
+epdg.epc.mnc340.mcc722.pub.3gppnetwork.org
 epdg.epc.mnc341.mcc722.pub.3gppnetwork.org
 epdg.epc.mnc350.mcc722.pub.3gppnetwork.org

@@ -54,6 +54,7 @@ epdg.epc.mnc030.mcc405.pub.3gppnetwork.org
 epdg.epc.mnc031.mcc404.pub.3gppnetwork.org
 epdg.epc.mnc031.mcc405.pub.3gppnetwork.org
 epdg.epc.mnc032.mcc405.pub.3gppnetwork.org
+epdg.epc.mnc033.mcc404.pub.3gppnetwork.org
 epdg.epc.mnc033.mcc405.pub.3gppnetwork.org
 epdg.epc.mnc034.mcc404.pub.3gppnetwork.org
 epdg.epc.mnc034.mcc405.pub.3gppnetwork.org
@@ -126,6 +127,7 @@ epdg.epc.mnc084.mcc404.pub.3gppnetwork.org
 epdg.epc.mnc085.mcc404.pub.3gppnetwork.org
 epdg.epc.mnc086.mcc404.pub.3gppnetwork.org
 epdg.epc.mnc087.mcc404.pub.3gppnetwork.org
+epdg.epc.mnc087.mcc405.pub.3gppnetwork.org
 epdg.epc.mnc088.mcc404.pub.3gppnetwork.org
 epdg.epc.mnc089.mcc404.pub.3gppnetwork.org
 epdg.epc.mnc090.mcc404.pub.3gppnetwork.org

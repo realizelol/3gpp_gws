@@ -1,3 +1,11 @@
 epdg.epc.mnc001.mcc415.pub.3gppnetwork.org
 epdg.epc.mnc003.mcc415.pub.3gppnetwork.org
 epdg.epc.mnc005.mcc415.pub.3gppnetwork.org
+epdg.epc.mnc032.mcc415.pub.3gppnetwork.org
+epdg.epc.mnc033.mcc415.pub.3gppnetwork.org
+epdg.epc.mnc034.mcc415.pub.3gppnetwork.org
+epdg.epc.mnc035.mcc415.pub.3gppnetwork.org
+epdg.epc.mnc036.mcc415.pub.3gppnetwork.org
+epdg.epc.mnc037.mcc415.pub.3gppnetwork.org
+epdg.epc.mnc038.mcc415.pub.3gppnetwork.org
+epdg.epc.mnc039.mcc415.pub.3gppnetwork.org
