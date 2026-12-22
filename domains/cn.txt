@@ -11,3 +11,4 @@ epdg.epc.mnc009.mcc460.pub.3gppnetwork.org
 epdg.epc.mnc011.mcc460.pub.3gppnetwork.org
 epdg.epc.mnc013.mcc460.pub.3gppnetwork.org
 epdg.epc.mnc020.mcc460.pub.3gppnetwork.org
+epdg.epc.mnc024.mcc460.pub.3gppnetwork.org

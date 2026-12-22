@@ -873,6 +873,7 @@ epdg.epc.mnc008.mcc250.pub.3gppnetwork.org
 epdg.epc.mnc008.mcc255.pub.3gppnetwork.org
 epdg.epc.mnc008.mcc260.pub.3gppnetwork.org
 epdg.epc.mnc008.mcc262.pub.3gppnetwork.org
+epdg.epc.mnc008.mcc268.pub.3gppnetwork.org
 epdg.epc.mnc008.mcc272.pub.3gppnetwork.org
 epdg.epc.mnc008.mcc274.pub.3gppnetwork.org
 epdg.epc.mnc008.mcc282.pub.3gppnetwork.org
@@ -892,10 +893,12 @@ epdg.epc.mnc008.mcc454.pub.3gppnetwork.org
 epdg.epc.mnc008.mcc456.pub.3gppnetwork.org
 epdg.epc.mnc008.mcc457.pub.3gppnetwork.org
 epdg.epc.mnc008.mcc460.pub.3gppnetwork.org
+epdg.epc.mnc008.mcc470.pub.3gppnetwork.org
 epdg.epc.mnc008.mcc505.pub.3gppnetwork.org
 epdg.epc.mnc008.mcc510.pub.3gppnetwork.org
 epdg.epc.mnc008.mcc525.pub.3gppnetwork.org
 epdg.epc.mnc008.mcc605.pub.3gppnetwork.org
+epdg.epc.mnc008.mcc606.pub.3gppnetwork.org
 epdg.epc.mnc008.mcc620.pub.3gppnetwork.org
 epdg.epc.mnc008.mcc634.pub.3gppnetwork.org
 epdg.epc.mnc008.mcc639.pub.3gppnetwork.org
@@ -937,6 +940,7 @@ epdg.epc.mnc009.mcc405.pub.3gppnetwork.org
 epdg.epc.mnc009.mcc413.pub.3gppnetwork.org
 epdg.epc.mnc009.mcc414.pub.3gppnetwork.org
 epdg.epc.mnc009.mcc417.pub.3gppnetwork.org
+epdg.epc.mnc009.mcc420.pub.3gppnetwork.org
 epdg.epc.mnc009.mcc425.pub.3gppnetwork.org
 epdg.epc.mnc009.mcc434.pub.3gppnetwork.org
 epdg.epc.mnc009.mcc437.pub.3gppnetwork.org
@@ -1000,6 +1004,7 @@ epdg.epc.mnc010.mcc350.pub.3gppnetwork.org
 epdg.epc.mnc010.mcc365.pub.3gppnetwork.org
 epdg.epc.mnc010.mcc404.pub.3gppnetwork.org
 epdg.epc.mnc010.mcc405.pub.3gppnetwork.org
+epdg.epc.mnc010.mcc420.pub.3gppnetwork.org
 epdg.epc.mnc010.mcc425.pub.3gppnetwork.org
 epdg.epc.mnc010.mcc432.pub.3gppnetwork.org
 epdg.epc.mnc010.mcc436.pub.3gppnetwork.org
@@ -1487,6 +1492,7 @@ epdg.epc.mnc024.mcc404.pub.3gppnetwork.org
 epdg.epc.mnc024.mcc425.pub.3gppnetwork.org
 epdg.epc.mnc024.mcc440.pub.3gppnetwork.org
 epdg.epc.mnc024.mcc454.pub.3gppnetwork.org
+epdg.epc.mnc024.mcc460.pub.3gppnetwork.org
 epdg.epc.mnc024.mcc505.pub.3gppnetwork.org
 epdg.epc.mnc024.mcc515.pub.3gppnetwork.org
 epdg.epc.mnc024.mcc530.pub.3gppnetwork.org
@@ -1540,6 +1546,7 @@ epdg.epc.mnc027.mcc240.pub.3gppnetwork.org
 epdg.epc.mnc027.mcc244.pub.3gppnetwork.org
 epdg.epc.mnc027.mcc250.pub.3gppnetwork.org
 epdg.epc.mnc027.mcc260.pub.3gppnetwork.org
+epdg.epc.mnc027.mcc272.pub.3gppnetwork.org
 epdg.epc.mnc027.mcc404.pub.3gppnetwork.org
 epdg.epc.mnc027.mcc405.pub.3gppnetwork.org
 epdg.epc.mnc027.mcc440.pub.3gppnetwork.org
@@ -1591,6 +1598,7 @@ epdg.epc.mnc030.mcc208.pub.3gppnetwork.org
 epdg.epc.mnc030.mcc214.pub.3gppnetwork.org
 epdg.epc.mnc030.mcc216.pub.3gppnetwork.org
 epdg.epc.mnc030.mcc222.pub.3gppnetwork.org
+epdg.epc.mnc030.mcc226.pub.3gppnetwork.org
 epdg.epc.mnc030.mcc234.pub.3gppnetwork.org
 epdg.epc.mnc030.mcc238.pub.3gppnetwork.org
 epdg.epc.mnc030.mcc240.pub.3gppnetwork.org
@@ -2058,6 +2066,7 @@ epdg.epc.mnc066.mcc404.pub.3gppnetwork.org
 epdg.epc.mnc066.mcc405.pub.3gppnetwork.org
 epdg.epc.mnc066.mcc418.pub.3gppnetwork.org
 epdg.epc.mnc066.mcc440.pub.3gppnetwork.org
+epdg.epc.mnc066.mcc515.pub.3gppnetwork.org
 epdg.epc.mnc066.mcc641.pub.3gppnetwork.org
 epdg.epc.mnc066.mcc901.pub.3gppnetwork.org
 epdg.epc.mnc067.mcc204.pub.3gppnetwork.org
@@ -2103,6 +2112,7 @@ epdg.epc.mnc070.mcc440.pub.3gppnetwork.org
 epdg.epc.mnc070.mcc441.pub.3gppnetwork.org
 epdg.epc.mnc070.mcc637.pub.3gppnetwork.org
 epdg.epc.mnc070.mcc722.pub.3gppnetwork.org
+epdg.epc.mnc070.mcc724.pub.3gppnetwork.org
 epdg.epc.mnc071.mcc216.pub.3gppnetwork.org
 epdg.epc.mnc071.mcc234.pub.3gppnetwork.org
 epdg.epc.mnc071.mcc248.pub.3gppnetwork.org
@@ -2206,6 +2216,7 @@ epdg.epc.mnc087.mcc440.pub.3gppnetwork.org
 epdg.epc.mnc088.mcc208.pub.3gppnetwork.org
 epdg.epc.mnc088.mcc222.pub.3gppnetwork.org
 epdg.epc.mnc088.mcc235.pub.3gppnetwork.org
+epdg.epc.mnc088.mcc238.pub.3gppnetwork.org
 epdg.epc.mnc088.mcc289.pub.3gppnetwork.org
 epdg.epc.mnc088.mcc404.pub.3gppnetwork.org
 epdg.epc.mnc088.mcc412.pub.3gppnetwork.org

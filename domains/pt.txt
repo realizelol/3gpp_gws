@@ -5,6 +5,7 @@ epdg.epc.mnc004.mcc268.pub.3gppnetwork.org
 epdg.epc.mnc005.mcc268.pub.3gppnetwork.org
 epdg.epc.mnc006.mcc268.pub.3gppnetwork.org
 epdg.epc.mnc007.mcc268.pub.3gppnetwork.org
+epdg.epc.mnc008.mcc268.pub.3gppnetwork.org
 epdg.epc.mnc011.mcc268.pub.3gppnetwork.org
 epdg.epc.mnc012.mcc268.pub.3gppnetwork.org
 epdg.epc.mnc013.mcc268.pub.3gppnetwork.org

@@ -200,7 +200,7 @@
 222;06;22206;Europe;Italy;IT;Vodafone Italia S.p.A.;Vodafone;;5G 3500
 222;07;22207;Europe;Italy;IT;Noverca;Kena Mobile;;MVNO
 222;08;22208;Europe;Italy;IT;Fastweb S.p.A.;Fastweb;;MVNO
-222;10;22210;Europe;Italy;IT;Vodafone Italia S.p.A.;Vodafone;ITAOM;GSM 900 / GSM 1800 / UMTS 900 / UMTS 2100 / LTE 800  / LTE 1500 / LTE 1800 / LTE 2100 / LTE 2600
+222;10;22210;Europe;Italy;IT;Vodafone Italia S.p.A.;Vodafone;ITAOM;GSM 900 / GSM 1800 / UMTS 900 / UMTS 2100 / LTE 800 / LTE 1500 / LTE 1800 / LTE 2100 / LTE 2600
 222;30;22230;Europe;Italy;IT;Rete Ferroviaria Italiana;RFI;;GSM-R 900
 222;33;22233;Europe;Italy;IT;Poste Mobile S.p.A.;Poste Mobile;;MVNO
 222;34;22234;Europe;Italy;IT;BT Italia;BT Italia;;MVNO
@@ -233,6 +233,7 @@
 226;15;22615;Europe;Romania;RO;Idilis;Idilis;;WiMAX / TD-LTE 2600
 226;16;22616;Europe;Romania;RO;Lycamobile Romania;Lycamobile;;MVNO
 226;19;22619;Europe;Romania;RO;Căile Ferate Române;CFR;;GSM-R 900
+226;30;22630;Europe;Romania;RO;Serviciul de Telecomunicatii Speciale;STS;;
 228;01;22801;Europe;Switzerland;CH;Swisscom AG;Swisscom;CHEC1;GSM 900 / UMTS 900 / LTE 800 / LTE 1800 / LTE 2100 / LTE 2600 / 5G 2100 / 5G 3500
 228;02;22802;Europe;Switzerland;CH;Sunrise Communications AG;Sunrise;CHEDX;GSM 900 / UMTS 900 / UMTS 2100 / LTE 800 / LTE 900 / LTE 1800 / LTE 2100 / LTE 2600 / 5G 3500
 228;03;22803;Europe;Switzerland;CH;Salt Mobile SA;Salt;CHEOR;GSM 1800 / UMTS 900 / UMTS 2100 / LTE 800 / LTE 1800 / LTE 2100 / LTE 2600
@@ -289,7 +290,7 @@
 232;04;23204;Europe;Austria;AT;T-Mobile Austria GmbH;Magenta;;
 232;05;23205;Europe;Austria;AT;Hutchison Drei Austria;3;AUTCA;GSM 900 / UMTS 2100 / LTE 900 / LTE 1800 / LTE 2100 / LTE 2600
 232;06;23206;Europe;Austria;AT;Orange Austria GmbH;Orange AT;;
-232;07;23207;Europe;Austria;AT;T-Mobile Austria;tele.ring;;MVNO
+232;07;23207;Europe;Austria;AT;T-Mobile Austria;tele.ring;AUTTR;MVNO
 232;08;23208;Europe;Austria;AT;Lycamobile Austria;Lycamobile;;MVNO
 232;09;23209;Europe;Austria;AT;A1 Telekom Austria;Tele2Mobil;;MVNO
 232;10;23210;Europe;Austria;AT;Hutchison Drei Austria;3;AUTHU;UMTS 2100 / LTE 1800 / LTE 2100 / LTE 2600 / 5G 3500
@@ -424,6 +425,7 @@
 238;66;23866;Europe;Denmark;DK;TT-Netværket P/S;;;GSM 900 / GSM 1800 / UMTS 900 / UMTS 2100 / LTE 800 / LTE 1800 / LTE 2600
 238;73;23873;Europe;Denmark;DK;Onomondo ApS;;;
 238;77;23877;Europe;Denmark;DK;Telenor Denmark;Telenor;DNKT2;GSM 900 / GSM 1800
+238;88;23888;Europe;Denmark;DK;Cobira ApS;;;
 238;96;23896;Europe;Denmark;DK;Telia Danmark;Telia;;
 240;01;24001;Europe;Sweden;SE;Telia Sverige AB;Telia;SWETR;GSM 900 / GSM 1800 / UMTS 900 / LTE 800 / LTE 1800 / LTE 2600
 240;02;24002;Europe;Sweden;SE;HI3G Access AB;3;SWEHU;UMTS 900 / UMTS 2100 / LTE 800 / LTE 2600 / TD-LTE 2600
@@ -566,7 +568,7 @@
 247;03;24703;Europe;Latvia;LV;Telekom Baltija;TRIATEL;;CDMA 450
 247;04;24704;Europe;Latvia;LV;Beta Telecom;;;
 247;05;24705;Europe;Latvia;LV;Bite Latvija;Bite;LVABT;GSM 900 / GSM 1800 / UMTS 2100 / LTE 800 / LTE 1800 / LTE 2600
-247;06;24706;Europe;Latvia;LV;Rigatta;;;
+247;06;24706;Europe;Latvia;LV;Rigatta;;;LTE
 247;07;24707;Europe;Latvia;LV;"SIA ""MEGATEL""";;;MVNO
 247;08;24708;Europe;Latvia;LV;IZZI;IZZI;;MVNO
 247;09;24709;Europe;Latvia;LV;Camel Mobile;Xomobile;;MVNO
@@ -759,12 +761,13 @@
 266;06;26606;Europe;Gibraltar (UK);GI;CTS Gibraltar;CTS Mobile;;UMTS 2100
 266;09;26609;Europe;Gibraltar (UK);GI;Eazitelecom;Shine;;GSM 1800 / UMTS 2100
 268;01;26801;Europe;Portugal;PT;Vodafone Portugal;Vodafone;PRTTL;GSM 900 / UMTS 900 / UMTS 2100 / LTE 800 / LTE 1800 / LTE 2600
-268;02;26802;Europe;Portugal;PT;Telecomunicações Móveis Nacionais;MEO;;
+268;02;26802;Europe;Portugal;PT;Telecomunicações Móveis Nacionais;MEO;;GSM / LTE 900 / LTE 1800 / LTE 2600 / 5G 2600 / 5G 3500
 268;03;26803;Europe;Portugal;PT;NOS Comunicações;NOS;PRTOP;GSM 900 / UMTS 2100 / LTE 800 / LTE 1800 / LTE 2600
 268;04;26804;Europe;Portugal;PT;LycaMobile;LycaMobile;;MVNO
 268;05;26805;Europe;Portugal;PT;Oniway - Inforcomunicaçôes, S.A.;;;UMTS 2100
 268;06;26806;Europe;Portugal;PT;Telecomunicações Móveis Nacionais;MEO;PRTTM;GSM 900 / UMTS 2100 / LTE 800 / LTE 1800 / LTE 2100 / LTE 2600
 268;07;26807;Europe;Portugal;PT;Mundio Mobile (Portugal) Limited;Vectone Mobile;;MVNO
+268;08;26808;Europe;Portugal;PT;Telecomunicações Móveis Nacionais;MEO;;
 268;11;26811;Europe;Portugal;PT;Compatel, Limited;;;
 268;12;26812;Europe;Portugal;PT;Infraestruturas de Portugal, S.A.;;;GSM-R
 268;13;26813;Europe;Portugal;PT;G9Telecom, S.A.;;;
@@ -798,6 +801,7 @@
 272;17;27217;Europe;Ireland;IE;Hutchison 3G Ireland limited;3;;
 272;18;27218;Europe;Ireland;IE;Cubic Telecom Limited;;;MVNO
 272;21;27221;Europe;Ireland;IE;Net Feasa Limited;;;MVNO
+272;27;27227;Europe;Ireland;IE;1GLOBAL;Lidl Connect;;
 274;01;27401;Europe;Iceland;IS;Iceland Telecom;Síminn;ISLPS;GSM 900 / GSM 1800 / UMTS 900 / UMTS 2100 / LTE 1800
 274;02;27402;Europe;Iceland;IS;Og fjarskipti hf;Vodafone;ISLTL;GSM 900 / GSM 1800 / UMTS 2100 / LTE 800 / LTE 1800
 274;03;27403;Europe;Iceland;IS;Og fjarskipti hf;Vodafone;;
@@ -979,7 +983,7 @@
 310;012;310012;North America and the Caribbean;United States of America;US;Verizon Wireless;Verizon;;LTE 700 / LTE 1700 / LTE 1900
 310;013;310013;North America and the Caribbean;United States of America;US;Verizon Wireless;Verizon;;
 310;014;310014;North America and the Caribbean;United States of America;US;;;;
-310;015;310015;North America and the Caribbean;United States of America;US;Southern Communications;Southern LINC;;
+310;015;310015;North America and the Caribbean;United States of America;US;Southern Communications;Southern LINC;;LTE 800
 310;016;310016;North America and the Caribbean;United States of America;US;AT&T Mobility;AT&T;;CDMA2000 1900 / CDMA2000 1700
 310;017;310017;North America and the Caribbean;United States of America;US;North Sight Communications Inc.;ProxTel;;iDEN
 310;020;310020;North America and the Caribbean;United States of America;US;Union Telephone Company;Union Wireless;USAUN;GSM 850 / GSM 1900 / UMTS
@@ -1339,8 +1343,8 @@
 313;070;313070;North America and the Caribbean;United States of America;US;Midwest Network Solutions Hub LLC;;;
 313;080;313080;North America and the Caribbean;United States of America;US;Speedwavz LLP;;;
 313;090;313090;North America and the Caribbean;United States of America;US;Vivint Wireless, Inc.;;;
-313;100;313100;North America and the Caribbean;United States of America;US;700 MHz Public Safety Broadband;FirstNet;;LTE 700
-313;110;313110;North America and the Caribbean;United States of America;US;700 MHz Public Safety Broadband;FirstNet;;LTE
+313;100;313100;North America and the Caribbean;United States of America;US;700 MHz Public Safety Broadband;FirstNet;;LTE 700
+313;110;313110;North America and the Caribbean;United States of America;US;700 MHz Public Safety Broadband;FirstNet;;LTE
 313;200;313200;North America and the Caribbean;United States of America;US;Mercury Network Corporation;;;
 313;210;313210;North America and the Caribbean;United States of America;US;AT&T Mobility;AT&T;;
 313;220;313220;North America and the Caribbean;United States of America;US;Custer Telephone Co-op (CTCI);;;
@@ -1377,7 +1381,7 @@
 313;550;313550;North America and the Caribbean;United States of America;US;Mile High Networks LLC;;;
 313;560;313560;North America and the Caribbean;United States of America;US;Transit Wireless LLC;;;
 313;790;313790;North America and the Caribbean;Puerto Rico;PR;Liberty Mobile P.R;;PRI01;
-314;100;314100;;United States of America;US;Reserved for Public Safety;;;
+314;100;314100;North America and the Caribbean;United States of America;US;Reserved for Public Safety;;;
 315;010;315010;North America and the Caribbean;United States of America;US;Citizens Broadband Radio Service;CBRS;;TD-LTE 3500
 316;010;316010;North America and the Caribbean;United States of America;US;Nextel Communications;Nextel;;iDEN 800
 316;011;316011;North America and the Caribbean;United States of America;US;Southern Communications Services;Southern LINC;;iDEN 800
@@ -1453,7 +1457,7 @@
 356;050;356050;North America and the Caribbean;Saint Kitts and Nevis;KN;Wireless Ventures (St Kitts-Nevis) Limited;Digicel;;GSM 900 / GSM 1800 / LTE 700
 356;070;356070;North America and the Caribbean;Saint Kitts and Nevis;KN;UTS;Chippie;;
 356;110;356110;North America and the Caribbean;Saint Kitts and Nevis;KN;Cable & Wireless St. Kitts & Nevis Ltd;FLOW;KNACW;GSM 850 / GSM 1900 / LTE 700
-358;110;358110;North America and the Caribbean;Saint Lucia;LC;Cable &  Wireless;FLOW;LCACW;GSM 850 / LTE 700
+358;110;358110;North America and the Caribbean;Saint Lucia;LC;Cable & Wireless;FLOW;LCACW;GSM 850 / LTE 700
 360;050;360050;North America and the Caribbean;Saint Vincent and the Grenadines;VC;Digicel (St. Vincent and the Grenadines) Limited;Digicel;;GSM 900 / GSM 1800 / GSM 1900 / LTE 700
 360;100;360100;North America and the Caribbean;Saint Vincent and the Grenadines;VC;;Cingular Wireless;;GSM 850
 360;110;360110;North America and the Caribbean;Saint Vincent and the Grenadines;VC;Cable & Wireless (St. Vincent & the Grenadines) Ltd;FLOW;VCTCW;GSM 850
@@ -1483,7 +1487,7 @@
 365;840;365840;North America and the Caribbean;Anguilla (UK);AI;Cable & Wireless;FLOW;AIACW;GSM 850 / UMTS 850 / UMTS 1900 / LTE 700
 366;020;366020;North America and the Caribbean;Dominica;DM;Digicel Group Limited;Digicel;;GSM 900 / GSM 1900 / UMTS 900 / UMTS 1800 / UMTS 1900 / LTE 700
 366;050;366050;North America and the Caribbean;Dominica;DM;Digicel;;;
-366;110;366110;North America and the Caribbean;Dominica;DM;Cable &  Wireless;FLOW;DMACW;GSM 850 / UMTS 850 / LTE 700
+366;110;366110;North America and the Caribbean;Dominica;DM;Cable & Wireless;FLOW;DMACW;GSM 850 / UMTS 850 / LTE 700
 368;01;36801;North America and the Caribbean;Cuba;CU;Empresa de Telecomunicaciones de Cuba, SA;CUBACEL;CUB01;GSM 900 / GSM 850 / UMTS 900
 370;01;37001;North America and the Caribbean;Dominican Republic;DO;Altice Group;Altice;DOM01;GSM 900 / GSM 1800 / GSM 1900 / UMTS 900 / LTE 1800
 370;02;37002;North America and the Caribbean;Dominican Republic;DO;Compañía Dominicana de Teléfonos;Claro;DOMCL;GSM 850 / GSM 1900 / UMTS 850 / LTE 1700
@@ -1566,7 +1570,7 @@
 404;55;40455;Asia and the Middle East;India;IN;Uttar Pradesh (East);cellone;;GSM 900 / UTMS 2100
 404;56;40456;Asia and the Middle East;India;IN;Uttar Pradesh (West);IDEA;INDEU;GSM 900
 404;57;40457;Asia and the Middle East;India;IN;Gujarat;cellone;;GSM 900 / UMTS 2100
-404;58;40458;Asia and the Middle East;India;IN;Madhya Pradesh & Chhattisgarh;cellone;;GSM 900  / UMTS 2100
+404;58;40458;Asia and the Middle East;India;IN;Madhya Pradesh & Chhattisgarh;cellone;;GSM 900 / UMTS 2100
 404;59;40459;Asia and the Middle East;India;IN;Rajasthan;cellone;;GSM 900 / UMTS 2100
 404;60;40460;Asia and the Middle East;India;IN;Rajasthan;Vodafone India;INDHM;GSM 900
 404;62;40462;Asia and the Middle East;India;IN;Jammu & Kashmir;cellone;;GSM 900 / UMTS 2100
@@ -1808,6 +1812,8 @@
 420;05;42005;Asia and the Middle East;Saudi Arabia;SA;Virgin Mobile Saudi Arabia;Virgin Mobile;;MVNO
 420;06;42006;Asia and the Middle East;Saudi Arabia;SA;Lebara Mobile;Lebara Mobile;SAULB;
 420;07;42007;Asia and the Middle East;Saudi Arabia;SA;Zain;;;
+420;09;42009;Asia and the Middle East;Saudi Arabia;SA;Salam;;;
+420;10;42010;Asia and the Middle East;Saudi Arabia;SA;RedBull;;;
 420;21;42021;Asia and the Middle East;Saudi Arabia;SA;Saudi Railways GSM;RGSM;;GSM-R 900
 421;01;42101;Asia and the Middle East;Yemen;YE;;SabaFon;YEMSA;GSM 900
 421;02;42102;Asia and the Middle East;Yemen;YE;Spacetel Yemen;MTN;YEMSP;GSM 900
@@ -2111,15 +2117,16 @@
 460;01;46001;Asia and the Middle East;China;CN;China Unicom;China Unicom;CHNCU;GSM 900 / GSM 1800 / UMTS 900 / UMTS 2100 / LTE 1800 / TD-LTE 2300 / TD-LTE 2500 / 5G 3500
 460;02;46002;Asia and the Middle East;China;CN;China Mobile;China Mobile;CHNCM;GSM 900 / GSM 1800 / TD-SCDMA 1900 / TD-SCDMA 2000 / TD-LTE 1900 / TD-LTE 2300 / TD-LTE 2500
 460;03;46003;Asia and the Middle East;China;CN;China Telecom;China Telecom;;CDMA2000 800 / LTE 850 / LTE 1800 / LTE 2100 / TD-LTE 2300 / TD-LTE 2500 / 5G 3500
-460;04;46004;Asia and the Middle East;China;CN;Global Star Satellite;China Mobile;;
+460;04;46004;Asia and the Middle East;China;CN;Global Star Satellite;China Mobile;;LTE 850 / LTE 5800
 460;05;46005;Asia and the Middle East;China;CN;China Telecom;China Telecom;;CDMA2000 800 / LTE 850 / LTE 1800 / LTE 2100 / TD-LTE 2300 / TD-LTE 2500
 460;06;46006;Asia and the Middle East;China;CN;China Unicom;China Unicom;CHNCC;GSM 900 / GSM 1800 / UMTS 2100
 460;07;46007;Asia and the Middle East;China;CN;China Mobile;China Mobile;CHNTD;GSM 900 / GSM 1800 / TD-SCDMA 1900 / TD-SCDMA 2000 / TD-LTE 1900 / TD-LTE 2300 / TD-LTE 2500
 460;08;46008;Asia and the Middle East;China;CN;China Mobile;China Mobile;;
 460;09;46009;Asia and the Middle East;China;CN;China Unicom;China Unicom;CHNCN;
-460;11;46011;Asia and the Middle East;China;CN;China Telecom;China Telecom;CHNDX;
-460;13;46013;Asia and the Middle East;China;CN;China Mobile;;CHNMM;
+460;11;46011;Asia and the Middle East;China;CN;China Telecom;China Telecom;CHNDX;LTE / TD-LTE 1900
+460;13;46013;Asia and the Middle East;China;CN;China Mobile;中国移动;CHNMM;TD-SCDMA / 5G 2500
 460;20;46020;Asia and the Middle East;China;CN;China Tietong;China Tietong;;GSM-R
+460;24;46024;Asia and the Middle East;China;CN;China Mobile;中国移动;;
 466;01;46601;Asia and the Middle East;Taiwan;TW;Far EasTone Telecommunications Co Ltd;FarEasTone;TWNFE;UMTS 2100 / LTE 700 / LTE 1800 / LTE 2600
 466;02;46602;Asia and the Middle East;Taiwan;TW;Far EasTone Telecommunications Co Ltd;FarEasTone;;GSM 900
 466;03;46603;Asia and the Middle East;Taiwan;TW;Far EasTone Telecommunications Co Ltd;FarEasTone;;UMTS 2100
@@ -2149,6 +2156,7 @@
 470;05;47005;Asia and the Middle East;Bangladesh;BD;Pacific Bangladesh Telecom Limited;Citycell;;CDMA 800
 470;06;47006;Asia and the Middle East;Bangladesh;BD;Citycell;;;
 470;07;47007;Asia and the Middle East;Bangladesh;BD;Bharti Airtel Bangladesh Ltd.;Airtel;BGDWT;GSM 900 / GSM 1800 / UMTS 2100
+470;08;47008;Asia and the Middle East;Bangladesh;BD;Banglalink Digital Communications Ltd.;Banglalink (Starlink);;LTE
 470;09;47009;Asia and the Middle East;Bangladesh;BD;Bangladesh Internet Exchange Limited (BIEL);ollo;;LTE 800 / LTE 2600 / WiMAX 3500
 470;10;47010;Asia and the Middle East;Bangladesh;BD;Banglalion Communications Ltd.;Banglalion;;TD-LTE 2600 / WiMAX 3500
 472;01;47201;Asia and the Middle East;Maldives;MV;Dhivehi Raajjeyge Gulhun;Dhiraagu;MDV01;GSM 900 / UMTS 2100 / LTE 1800 / LTE 2600 / 5G 3500
@@ -2257,6 +2265,7 @@
 515;11;51511;Oceania;Philippines;PH;PLDT via ACeS Philippines;;;
 515;18;51518;Oceania;Philippines;PH;PLDT via Smart's Connectivity Unlimited Resources Enterprise;Cure;;GSM 900 / UMTS 2100
 515;24;51524;Oceania;Philippines;PH;ABS-CBN Convergence with Globe Telecom;ABS-CBN Mobile;;MVNO
+515;66;51566;Oceania;Philippines;PH;DITO;;;LTE
 515;88;51588;Oceania;Philippines;PH;Next Mobile Inc.;;;iDEN
 520;00;52000;Oceania;Thailand;TH;CAT Telecom;TrueMove H / my by CAT;THACT;UMTS 850
 520;01;52001;Oceania;Thailand;TH;Advanced Info Service;AIS;THAWN;GSM 900 / UMTS 900
@@ -2283,7 +2292,7 @@
 525;10;52510;Oceania;Singapore;SG;TPG Telecom Pte Ltd;;;LTE 900 / TD-LTE 2300
 525;11;52511;Oceania;Singapore;SG;M1 Limited;M1;;
 525;12;52512;Oceania;Singapore;SG;GRID Communications Pte Ltd.;Grid;;iDEN 800
-528;01;52801;Oceania;Brunei;BN;Telekom Brunei Berhad;TelBru;BRNTB;
+528;01;52801;Oceania;Brunei;BN;Telekom Brunei Berhad;TelBru;BRNTB;UMTS 900 / UMTS 2100 / LTE 900 / LTE 1800 / LTE 2100 / 5G 3500
 528;02;52802;Oceania;Brunei;BN;Progresif Cellular Sdn Bhd;PCSB;BRNBR;UMTS 2100
 528;03;52803;Oceania;Brunei;BN;Unified National Networks Sdn Bhd;UNN;BRNUN;
 528;11;52811;Oceania;Brunei;BN;Data Stream Technology Sdn Bhd;DST;BRNDS;GSM 900 / UMTS 2100 / LTE 1800
@@ -2365,6 +2374,7 @@
 606;02;60602;Africa;Libya;LY;Al-Jeel Al-Jadeed;Al-Jeel Phone;;MVNO
 606;03;60603;Africa;Libya;LY;Libya Telecom & Technology (LTT);Libya Phone;;MVNO / LTE 800
 606;06;60606;Africa;Libya;LY;Hatef Libya;Hatef Libya;;CDMA2000
+606;08;60608;Africa;Libya;LY;Libya Telecom & Technology (LTT);Libya Phone;;
 607;01;60701;Africa;Gambia;GM;Gamcel;Gamcel;;GSM 900 / GSM 1800 / UMTS 2100
 607;02;60702;Africa;Gambia;GM;Africell;Africell;GMBAC;GSM 900 / GSM 1800 / UMTS 2100 / LTE 1800
 607;03;60703;Africa;Gambia;GM;Comium;Comium;GMBCM;GSM 900 / GSM 1800
@@ -2745,6 +2755,7 @@
 724;38;72438;South and Central America;Brazil;BR;Claro;Claro;;
 724;39;72439;South and Central America;Brazil;BR;NII Holdings, Inc.;Nextel;;UMTS 2100 / LTE 1800 / LTE 2100
 724;54;72454;South and Central America;Brazil;BR;PORTO SEGURO TELECOMUNICAÇÔES;Conecta;;MVNO
+724;70;72470;South and Central America;Brazil;BR;Iez! Telecom Ltda.;iez!;;
 724;99;72499;South and Central America;Brazil;BR;;Local;BRABT;
 730;00;73000;South and Central America;Chile;CL;TESAM SA;;;
 730;01;73001;South and Central America;Chile;CL;Entel Telefonía Móvil S.A.;entel;CHLMV;GSM 1900 / UMTS 1900 / LTE 700 / LTE 2600
@@ -2864,7 +2875,7 @@
 901;42;90142;Worldwide;Worldwide;XX;DCN Hub ehf;;;
 901;43;90143;Worldwide;Worldwide;XX;EMnify GmbH;;;MVNO
 901;44;90144;Worldwide;Worldwide;XX;AT&T Inc.;;;
-901;45;90145;Worldwide;Worldwide;XX;Advanced Wireless Network Company Limited;;;
+901;45;90145;Worldwide;Worldwide;XX;Advanced Wireless Network Company Limited;;;CDMA 2100
 901;46;90146;Worldwide;Worldwide;XX;Telecom26 AG;;;MVNO
 901;47;90147;Worldwide;Worldwide;XX;Ooredoo;;;
 901;48;90148;Worldwide;Worldwide;XX;Communication for Devices in Sweden AB;Com4;;
@@ -2875,7 +2886,7 @@
 901;53;90153;Worldwide;Worldwide;XX;Deutsche Telekom AG;;;Satellite
 901;54;90154;Worldwide;Worldwide;XX;Teleena Holding B.V.;;;
 901;55;90155;Worldwide;Worldwide;XX;Beezz Communication Solutions Ltd.;;;
-901;56;90156;Worldwide;Worldwide;XX;European Telecommunications Standards Institute;ETSI;;
+901;56;90156;Worldwide;Worldwide;XX;European Telecommunications Standards Institute;ETSI;;LTE 700 / 5G 600
 901;57;90157;Worldwide;Worldwide;XX;SAP;;;
 901;58;90158;Worldwide;Worldwide;XX;Belgacom ICS SA;BICS;;
 901;59;90159;Worldwide;Worldwide;XX;MessageBird B.V.;;;
